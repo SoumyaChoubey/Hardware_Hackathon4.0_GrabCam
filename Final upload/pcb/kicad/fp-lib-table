@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "gripper_hub")(type "KiCad")(uri "${KIPRJMOD}/gripper_hub.pretty")(options "")(descr "Footprints of the vision gripper hub; GD008 pads follow the PCBCupid library"))
+)

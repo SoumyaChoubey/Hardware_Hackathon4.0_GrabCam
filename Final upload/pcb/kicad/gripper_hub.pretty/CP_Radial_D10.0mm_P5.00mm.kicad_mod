@@ -1,0 +1,17 @@
+(footprint "CP_Radial_D10.0mm_P5.00mm" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (property "Sheetfile" "gripper_hub_v2_4.kicad_sch")
+  (property "Sheetname" "")
+  (attr through_hole)
+  (fp_text reference "REF**" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 86b8564d-addf-4b87-b67d-8861a5439011)
+  )
+  (fp_text value "CP_Radial_D10.0mm_P5.00mm" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 99c30018-76ff-443f-a8e5-3d72e61594c0)
+  )
+  (pad "1" thru_hole rect (at 0 0) (size 2 2) (drill 1) (layers "*.Cu" "*.Mask")
+    (thermal_bridge_angle 45) (tstamp ad13f2da-3602-4434-9348-71ee4cc54644))
+  (pad "2" thru_hole circle (at 5 0) (size 2 2) (drill 1) (layers "*.Cu" "*.Mask") (tstamp b83691d4-4728-4f41-84a7-990e479d279b))
+)

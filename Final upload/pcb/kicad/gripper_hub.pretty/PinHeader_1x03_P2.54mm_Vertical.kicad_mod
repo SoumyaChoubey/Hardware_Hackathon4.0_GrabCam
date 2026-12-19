@@ -1,0 +1,18 @@
+(footprint "PinHeader_1x03_P2.54mm_Vertical" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (property "Sheetfile" "gripper_hub_v2_4.kicad_sch")
+  (property "Sheetname" "")
+  (attr through_hole)
+  (fp_text reference "REF**" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 9fd1a1ae-dfd8-49a5-8ff4-c2b2a599ab1a)
+  )
+  (fp_text value "PinHeader_1x03_P2.54mm_Vertical" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 44ff5df2-f9b6-49a3-84f9-ca9046a5b201)
+  )
+  (pad "1" thru_hole rect (at 0 0) (size 1.8 1.8) (drill 1) (layers "*.Cu" "*.Mask")
+    (thermal_bridge_angle 45) (tstamp a40b8aee-2f76-45dc-8c42-bfc653fcbf79))
+  (pad "2" thru_hole circle (at 0 2.54) (size 1.8 1.8) (drill 1) (layers "*.Cu" "*.Mask") (tstamp 415a3d66-9ad4-4518-a9e8-8cc39e65d9b5))
+  (pad "3" thru_hole circle (at 0 5.08) (size 1.8 1.8) (drill 1) (layers "*.Cu" "*.Mask") (tstamp dee4bef4-939c-47b5-880e-bb5ff3bdaf1d))
+)

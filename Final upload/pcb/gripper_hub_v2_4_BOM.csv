@@ -1,0 +1,15 @@
+Ref,Qty,Part,Where it goes on the board,Notes,Status
+U1,1,Glyph S3 Lucid LCD Development Board (PCBCupid GD008),"Top side, SCREEN UP: module, USB-C and buttons face the board; USB-C end at the left over the notch","Sits 5 mm up on header plastic plus one empty plastic spacer; 16-pin row into the top row of holes, 12-pin row into the bottom row. Solder on the screen side.",You have it
+U2,1,ESP32-CAM (ESP32-S) with RHYX-M21-45 / GC2145 camera,Underneath the board on the U2 outline; lens facing away from the board; antenna overhangs the bottom edge,Its own male pins go up through the U2 holes and are soldered on top. The pin next to U0T (GND or GND/R) is deliberately unconnected. No microSD card (it shares IO13/IO14).,You have it
+J5,1,G-MOD USB-to-TTL Type-C (PCBCupid GM007),Connected to the J5 1x5 header with 5 female-female jumper wires,Match the labels: VBUS-VBUS and VDD-VDD (both go nowhere) / TX-TX / RX-RX / G-G. Only used to flash the camera.,You have it
+J2,1,Tower Pro MG995 servo,J2 header: S (signal/orange) / + (red) / G (brown),Plug the servo lead straight onto the header,You have it
+J4,1,WS2812B 16-LED ring with 3-pin JST lead (about 44.5 mm across),Around the camera lens on the back; its 3 wires solder into J4 from below (DIN / 5V / GND on the bottom silkscreen),No header at J4. Use the ring's DIN pad. Hold it with a small 3D-printed holder.,You have it
+J1,1,DC jack with screw terminal + red and black hookup wire,J1 pads: +5V (square pad) and GND,Red wire from the jack's + terminal to +5V; black wire to GND. Check jack polarity with a multimeter first.,You have it
+-,1,DC adapter 5 V 2 A (centre-positive),Into the DC jack,A 5 V 3 A adapter is the drop-in fix if the boards reset when the servo works hard,You have it
+C1 C2,2,220 uF 50 V radial electrolytic capacitor (5 mm lead spacing; up to 10 mm diameter),C1 by the servo/ring headers; C2 beside the camera,Solder these last. Long lead (+) into the square pad marked +. Stripe (-) to the round pad.,You have it (need 2)
+U1 J2 J5 JP1 JP2,40 pins + spacers,2.54 mm male pin header (2x40 strip GEC035),U1 16+12 / J2 3 / J5 5 / JP1 2 / JP2 2 (none at J4),"Split the 2x40 into single rows. From the spare row, push the pins out of a 16-pin and a 12-pin piece: those empty plastic strips are the Glyph spacers.",You have it
+J5 JP1 JP2,7,Female-female jumper wires,5 for the G-MOD / 1 across JP1 / 1 across JP2 (only while flashing),JP1 must be OPEN whenever the Glyph's USB-C cable is plugged in,You have it (pack of 20)
+H1-H4,4,M3 nylon standoff 20 mm + M3 nylon screws,Four corner holes,The camera hangs about 11-13 mm under the board. Nylon avoids any chance of a short. Leave the washer off at the top-left hole (Glyph USB-C plug).,To buy
+(optional),1,1N4001 diode,In series with the ring's 5 V lead (stripe towards the ring),Only if the ring flickers or shows wrong colours,Optional (about Rs 5)
+-,1,LED ring holder (3D-printed spacer about 8 mm),Holds the ring centred on the lens,Print at the hackathon workshop,To make
+PCB,5,"Bare board gripper_hub_v2_4 (70 x 58 mm 2-layer, notch at the left edge)",-,Order with gripper_hub_v2_4_gerbers.zip,To order

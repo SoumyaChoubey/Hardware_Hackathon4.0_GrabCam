@@ -1,0 +1,17 @@
+(footprint "WirePads_1x02_P5.00mm_D1.3mm" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (property "Sheetfile" "gripper_hub_v2_4.kicad_sch")
+  (property "Sheetname" "")
+  (attr through_hole)
+  (fp_text reference "REF**" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 681dd97a-0d8b-468e-b593-0fbdc26b99f3)
+  )
+  (fp_text value "WirePads_1x02_P5.00mm_D1.3mm" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp d69dbf0a-69e5-495e-aaa4-790a22584a71)
+  )
+  (pad "1" thru_hole circle (at 0 0) (size 2.6 2.6) (drill 1.3) (layers "*.Cu" "*.Mask") (tstamp a8e3fb65-83b6-4dc8-a7e3-fe6030e39027))
+  (pad "2" thru_hole rect (at 5 0) (size 2.6 2.6) (drill 1.3) (layers "*.Cu" "*.Mask")
+    (thermal_bridge_angle 45) (tstamp 4bb7c561-b963-4fbf-9df7-1cfecc4a4f0b))
+)

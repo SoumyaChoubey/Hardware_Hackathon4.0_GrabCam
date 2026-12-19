@@ -1,0 +1,13 @@
+(footprint "MountingHole_3.2mm_M3" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 519153f6-5f4c-4d4a-b74b-7135a26f2d41)
+  )
+  (fp_text value "MountingHole_3.2mm_M3" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 9c183ce5-5a65-4b83-a930-db7a0c6cc92b)
+  )
+  (pad "" np_thru_hole circle (at 0 0) (size 3.2 3.2) (drill 3.2) (layers "F&B.Cu" "*.Mask") (tstamp 6fcfc54f-59f7-492b-b622-6e1ba70fc7b6))
+)

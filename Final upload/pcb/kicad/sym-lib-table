@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "pcbcupid_symbol_lib")(type "KiCad")(uri "${KIPRJMOD}/pcbcupid_symbol_lib.kicad_sym")(options "")(descr "GD008 and GM007 from pcbcupid-hardware-library"))
+  (lib (name "gripper_hub")(type "KiCad")(uri "${KIPRJMOD}/gripper_hub.kicad_sym")(options "")(descr "Project symbols"))
+)
