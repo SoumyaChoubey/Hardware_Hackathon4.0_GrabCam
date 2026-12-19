@@ -1,0 +1,8 @@
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+firmware/camera/components/
+*.log
+*log*.txt
+__pycache__/
